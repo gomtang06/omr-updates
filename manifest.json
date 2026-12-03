@@ -1,11 +1,11 @@
 {
- "version": "8.0.2",
+ "version": "8.0.3",
  "protocol": 1,
  "min_launcher": 1,
- "url": "releases/omr-8.0.2.zip",
- "sha256": "7bf13b203b48d377f4b904acfc4478b67e6ff753aac1fdf2008df0c6fa2d0d4f",
- "size": 62661,
- "released": "2026-12-03T14:27:49",
- "notes": "자동 업데이트 시험",
- "signature": "g8YOJGIuAvJEVrN4z/l956Rxv4V/XxYL8gqRe16Wbu1uR0VpAQFu9+1JuT9vVf2N+f26MXydMdy2LmldHTQ6Bg=="
+ "url": "releases/omr-8.0.3.zip",
+ "sha256": "1624f549873ebc05394957bf1e2c261abdb1b06d97dcbc59ec23860661ad0bcd",
+ "size": 63027,
+ "released": "2026-12-03T14:37:32",
+ "notes": "플랫폼 사이트 안에서 열기",
+ "signature": "WCY5WTXVqnlQADnqw5x6fzEc6kxeRQ7xH+KKxYbfnVOZbL7w1AeLAmsE6slswekWlpRcHmqZ+acwtDmzZz+dDA=="
 }
