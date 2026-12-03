@@ -1,0 +1,11 @@
+{
+ "version": "8.0.1",
+ "protocol": 1,
+ "min_launcher": 1,
+ "url": "releases/omr-8.0.1.zip",
+ "sha256": "7b1fb729c848589601213441277a5abcfdaf8a5e70d551c3caccf04676b6ec07",
+ "size": 62661,
+ "released": "2026-12-03T13:19:34",
+ "notes": "설치 시험",
+ "signature": "4gCjoletEUW1vXGRBT0Eh6xi/mBRYm5bfTKYeC2VD79dzlKYLSWD2cWFg6uHs2HpKLIx/vJDgWg2zokSLAyrAQ=="
+}
