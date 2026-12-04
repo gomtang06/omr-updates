@@ -1,11 +1,11 @@
 {
- "version": "8.0.3",
+ "version": "8.0.4",
  "protocol": 1,
  "min_launcher": 1,
- "url": "releases/omr-8.0.3.zip",
- "sha256": "1624f549873ebc05394957bf1e2c261abdb1b06d97dcbc59ec23860661ad0bcd",
- "size": 63027,
- "released": "2026-12-03T14:37:32",
- "notes": "플랫폼 사이트 안에서 열기",
- "signature": "WCY5WTXVqnlQADnqw5x6fzEc6kxeRQ7xH+KKxYbfnVOZbL7w1AeLAmsE6slswekWlpRcHmqZ+acwtDmzZz+dDA=="
+ "url": "releases/omr-8.0.4.zip",
+ "sha256": "917fa5868f9334096adac5b4c31ef8e310d1f236e752f1135bc2ae52241a4dd7",
+ "size": 63032,
+ "released": "2026-12-04T16:29:26",
+ "notes": "이름 변경: HWP커넥터",
+ "signature": "mzcYV5SodQA/LfRe5bIdU9InyhNzoLM1x2Uv7nZn7Gjvnx9iXkkOkPWLbiz9iEVql8OFo6vD15VB9GhYyjpDAw=="
 }
