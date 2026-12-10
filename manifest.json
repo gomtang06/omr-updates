@@ -1,11 +1,11 @@
 {
- "version": "9.0.0",
+ "version": "9.0.1",
  "protocol": 1,
  "min_launcher": 1,
- "url": "releases/omr-9.0.0.zip",
- "sha256": "4d331a7d672c58b40416e98f098a5f33fb12780952704fd81ea6695da71e64e6",
- "size": 83680,
- "released": "2026-12-10T21:38:42",
- "notes": "일반/변형 오답노트 모드, 변형 매핑 파일 지원",
- "signature": "MOa0tclTaX5bwJbpPUQoXL4fWGlKVZjhjxOB7wxGSA6Coj8CeK4PSSUd6oGnzOGwTfIEmoYdEmnpTrJai+QqAw=="
+ "url": "releases/omr-9.0.1.zip",
+ "sha256": "05dc6b5d39c6a316b4982e1a7e225a23a22973a6aa07066d2774d611c1cfec49",
+ "size": 85009,
+ "released": "2026-12-10T22:27:38",
+ "notes": "웹 화면용 고정 API(CORS, /api/hello), 인쇄 폴더 경로 유지",
+ "signature": "l9px0aWspZjbLL3njNs4VYzBSxbyyyCFrI9U15dGj8KrrQfUD3WCWySC0Qydg8+gxCDAFTUIynA6fJyF+4EfCQ=="
 }
