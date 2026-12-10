@@ -1,11 +1,11 @@
 {
- "version": "9.0.2",
+ "version": "9.0.3",
  "protocol": 1,
  "min_launcher": 1,
- "url": "releases/omr-9.0.2.zip",
- "sha256": "29f1eefc886d0560cd505006133a4f7c4eb44a0efc6d7f5ddf7a52dbf6a129fb",
- "size": 85605,
- "released": "2026-12-11T02:27:20",
- "notes": "보안·안정성 보완: 인쇄 폴더는 로컬만 허용, 폴더 열기는 폴더만, 요청 크기·설정 값 검증 강화",
- "signature": "+JFy9PCfCH3EiGYEpJ/OxbMhQMXSBIJw13igYEhnMsnO54Nt4UPJ/R3tCG8q+U0eLVQuLwDBFXaR0w6+9xyLCQ=="
+ "url": "releases/omr-9.0.3.zip",
+ "sha256": "4216e770860083cc610773b30c9d823bfce6e1e011042f81c83558ad0c733c71",
+ "size": 85851,
+ "released": "2026-12-11T08:47:10",
+ "notes": "안정성 보완: 작업 개수 상한, 오류 메시지에서 경로 숨김, 보안 헤더 추가",
+ "signature": "J060Y8W1JcIGZLrOdpMwVuc5stB1leka++U09d7FsSO9zd/empSIb/HbCpmQPakDeFx+C25B+C0HCobNCyylBg=="
 }
