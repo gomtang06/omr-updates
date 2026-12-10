@@ -1,11 +1,11 @@
 {
- "version": "8.0.5",
+ "version": "9.0.0",
  "protocol": 1,
  "min_launcher": 1,
- "url": "releases/omr-8.0.5.zip",
- "sha256": "228a066118e63832760ed7169c61007883f4c9ede868d264fdad2da60b215d9f",
- "size": 64170,
- "released": "2026-12-04T17:40:11",
- "notes": "화면 이어보기, 업데이트 미루기",
- "signature": "J5oKdsTIp7bUT7QD2MOiQQPiKYtHrz+7Ehk3L2krGMEB/1dtDwXHOQzQvjPqHhsFTmXaYVji5EyO3qjMrtz/DA=="
+ "url": "releases/omr-9.0.0.zip",
+ "sha256": "4d331a7d672c58b40416e98f098a5f33fb12780952704fd81ea6695da71e64e6",
+ "size": 83680,
+ "released": "2026-12-10T21:38:42",
+ "notes": "일반/변형 오답노트 모드, 변형 매핑 파일 지원",
+ "signature": "MOa0tclTaX5bwJbpPUQoXL4fWGlKVZjhjxOB7wxGSA6Coj8CeK4PSSUd6oGnzOGwTfIEmoYdEmnpTrJai+QqAw=="
 }
