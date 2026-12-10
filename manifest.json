@@ -1,11 +1,11 @@
 {
- "version": "9.0.1",
+ "version": "9.0.2",
  "protocol": 1,
  "min_launcher": 1,
- "url": "releases/omr-9.0.1.zip",
- "sha256": "05dc6b5d39c6a316b4982e1a7e225a23a22973a6aa07066d2774d611c1cfec49",
- "size": 85009,
- "released": "2026-12-10T22:27:38",
- "notes": "웹 화면용 고정 API(CORS, /api/hello), 인쇄 폴더 경로 유지",
- "signature": "l9px0aWspZjbLL3njNs4VYzBSxbyyyCFrI9U15dGj8KrrQfUD3WCWySC0Qydg8+gxCDAFTUIynA6fJyF+4EfCQ=="
+ "url": "releases/omr-9.0.2.zip",
+ "sha256": "29f1eefc886d0560cd505006133a4f7c4eb44a0efc6d7f5ddf7a52dbf6a129fb",
+ "size": 85605,
+ "released": "2026-12-11T02:27:20",
+ "notes": "보안·안정성 보완: 인쇄 폴더는 로컬만 허용, 폴더 열기는 폴더만, 요청 크기·설정 값 검증 강화",
+ "signature": "+JFy9PCfCH3EiGYEpJ/OxbMhQMXSBIJw13igYEhnMsnO54Nt4UPJ/R3tCG8q+U0eLVQuLwDBFXaR0w6+9xyLCQ=="
 }
