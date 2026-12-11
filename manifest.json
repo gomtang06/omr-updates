@@ -1,11 +1,11 @@
 {
- "version": "9.0.3",
+ "version": "9.0.4",
  "protocol": 1,
  "min_launcher": 1,
- "url": "releases/omr-9.0.3.zip",
- "sha256": "4216e770860083cc610773b30c9d823bfce6e1e011042f81c83558ad0c733c71",
- "size": 85851,
- "released": "2026-12-11T08:47:10",
- "notes": "안정성 보완: 작업 개수 상한, 오류 메시지에서 경로 숨김, 보안 헤더 추가",
- "signature": "J060Y8W1JcIGZLrOdpMwVuc5stB1leka++U09d7FsSO9zd/empSIb/HbCpmQPakDeFx+C25B+C0HCobNCyylBg=="
+ "url": "releases/omr-9.0.4.zip",
+ "sha256": "4927f25f8f4d5f3256840629c8b0f8f5016a94e4366a143c7e66fc9d4012df28",
+ "size": 86013,
+ "released": "2026-12-11T09:14:11",
+ "notes": "보완: 인쇄 폴더는 드라이브 문자 경로만 허용, 빈 번호 형식 저장 허용, 최근 작업 보존",
+ "signature": "Z0In5raNOCxQNcaCdt/LIp/e2mBDat0sPV1zfXymQfGGJQUNMqzKwspHu7H6ezW7pMmrxjrbkZEhsVnJtQxlBQ=="
 }
