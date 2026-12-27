@@ -1,11 +1,11 @@
 {
- "version": "10.0.0",
+ "version": "10.0.1",
  "protocol": 1,
  "min_launcher": 1,
- "url": "releases/omr-10.0.0.zip",
- "sha256": "aa4ff2b7a79949d7d72f792446df78146f881badbcfbfba55c1f9a2efeb0fa8b",
- "size": 86620,
- "released": "2026-12-27T13:35:17",
- "notes": "수업 슬라이드 저장 기능",
- "signature": "wS79qEtrPbYOxhWfX5pv1wv5rD0gkW79KP3Rtirr6XZkxuyySqPdNxTkrV3wcTJjLaYsU6Bxj4j508TX7kUMCg=="
+ "url": "releases/omr-10.0.1.zip",
+ "sha256": "e1f0210eb9e01b7f130216b37c3e51c19ec1d7a32e35bfdbbe7aa5a5656c61dc",
+ "size": 87865,
+ "released": "2026-12-27T16:49:36",
+ "notes": "멈춘 한글 정리, 변환 시간 제한, 문서 검사, 보안 모듈 위치 변경",
+ "signature": "UA6pZXTP6jy53VUoMiySbMw6M/7+o0JB0v4gFMZChCx0+3kU5Kej5XbjBF6OJkpgr2ayM049Uoq9DvXDdNwyDQ=="
 }
