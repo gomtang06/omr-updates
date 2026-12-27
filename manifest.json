@@ -1,11 +1,11 @@
 {
- "version": "9.0.4",
+ "version": "10.0.0",
  "protocol": 1,
  "min_launcher": 1,
- "url": "releases/omr-9.0.4.zip",
- "sha256": "4927f25f8f4d5f3256840629c8b0f8f5016a94e4366a143c7e66fc9d4012df28",
- "size": 86013,
- "released": "2026-12-11T09:14:11",
- "notes": "보완: 인쇄 폴더는 드라이브 문자 경로만 허용, 빈 번호 형식 저장 허용, 최근 작업 보존",
- "signature": "Z0In5raNOCxQNcaCdt/LIp/e2mBDat0sPV1zfXymQfGGJQUNMqzKwspHu7H6ezW7pMmrxjrbkZEhsVnJtQxlBQ=="
+ "url": "releases/omr-10.0.0.zip",
+ "sha256": "aa4ff2b7a79949d7d72f792446df78146f881badbcfbfba55c1f9a2efeb0fa8b",
+ "size": 86620,
+ "released": "2026-12-27T13:35:17",
+ "notes": "수업 슬라이드 저장 기능",
+ "signature": "wS79qEtrPbYOxhWfX5pv1wv5rD0gkW79KP3Rtirr6XZkxuyySqPdNxTkrV3wcTJjLaYsU6Bxj4j508TX7kUMCg=="
 }
