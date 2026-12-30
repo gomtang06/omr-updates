@@ -1,11 +1,11 @@
 {
- "version": "10.0.2",
+ "version": "10.1.0",
  "protocol": 1,
  "min_launcher": 1,
- "url": "releases/omr-10.0.2.zip",
- "sha256": "1e15f61d51ef806b91f623b792bfcb10d57c2f32d301dc8b3b79520127aebed5",
- "size": 87938,
- "released": "2026-12-27T17:38:31",
- "notes": "변환을 끝낼 때 직접 연 한글은 건드리지 않음",
- "signature": "sIif2OwVguTNQzXEzGTh6ZQryyqst/Pl9PxzRXH/oXE63+/FOAfbxe0uD0K7n2jDDaMoNM/pVyDn/AR5xK9GDg=="
+ "url": "releases/omr-10.1.0.zip",
+ "sha256": "5c3fa6221af396861454ad745fd3e297e2ac7f72a12fe09e0b4ca0733f603d2e",
+ "size": 88378,
+ "released": "2026-12-30T21:07:27",
+ "notes": "일괄 인쇄에서 HWP 파일을 골라 인쇄",
+ "signature": "vwjmMIQOga88kw3BBnX67Rir9asgV8xhNcnMkBKUOKA/St5K0zSgkVdX6stHIOuRI+K9FDXUlKqUv1Tw/jjzCg=="
 }
