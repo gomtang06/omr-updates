@@ -1,11 +1,11 @@
 {
- "version": "10.2.0",
+ "version": "10.2.1",
  "protocol": 1,
  "min_launcher": 1,
- "url": "releases/omr-10.2.0.zip",
- "sha256": "3394a8bfbb93440acc8931ca8457e0324bdb8e35b434e70e454f479e2082c6bd",
- "size": 88707,
- "released": "2026-12-30T21:35:21",
- "notes": "일괄 인쇄에서 프린터 설정 창 열기",
- "signature": "fnNUqqr5fWlb9fu1yem+9vYE/qnHlAlNVmdyKhP8jlsJDKhpGHAojUqDPZPzWJKJIOnUrhZmi3mDm2qNlmpaDA=="
+ "url": "releases/omr-10.2.1.zip",
+ "sha256": "8791c92cfd3b59c7b3a6c174e37c622bcd90723c5ac7dc5e60d024aea6ab72af",
+ "size": 88697,
+ "released": "2026-12-30T21:43:27",
+ "notes": "프린터 설정 표시 수정, 인쇄를 시작하지 못하면 올린 파일 삭제",
+ "signature": "fMmV97O8EBf92nclIew5LDYEYyASERbC9vKyAEThBOB332jHa50tGJ0i+oXCOiuXeOZeWAL2RfYxNu6E59yVDw=="
 }
