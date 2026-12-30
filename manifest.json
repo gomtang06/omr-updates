@@ -1,11 +1,11 @@
 {
- "version": "10.1.0",
+ "version": "10.2.0",
  "protocol": 1,
  "min_launcher": 1,
- "url": "releases/omr-10.1.0.zip",
- "sha256": "5c3fa6221af396861454ad745fd3e297e2ac7f72a12fe09e0b4ca0733f603d2e",
- "size": 88378,
- "released": "2026-12-30T21:07:27",
- "notes": "일괄 인쇄에서 HWP 파일을 골라 인쇄",
- "signature": "vwjmMIQOga88kw3BBnX67Rir9asgV8xhNcnMkBKUOKA/St5K0zSgkVdX6stHIOuRI+K9FDXUlKqUv1Tw/jjzCg=="
+ "url": "releases/omr-10.2.0.zip",
+ "sha256": "3394a8bfbb93440acc8931ca8457e0324bdb8e35b434e70e454f479e2082c6bd",
+ "size": 88707,
+ "released": "2026-12-30T21:35:21",
+ "notes": "일괄 인쇄에서 프린터 설정 창 열기",
+ "signature": "fnNUqqr5fWlb9fu1yem+9vYE/qnHlAlNVmdyKhP8jlsJDKhpGHAojUqDPZPzWJKJIOnUrhZmi3mDm2qNlmpaDA=="
 }
