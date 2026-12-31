@@ -1,11 +1,11 @@
 {
- "version": "10.2.1",
+ "version": "10.2.2",
  "protocol": 1,
  "min_launcher": 1,
- "url": "releases/omr-10.2.1.zip",
- "sha256": "8791c92cfd3b59c7b3a6c174e37c622bcd90723c5ac7dc5e60d024aea6ab72af",
- "size": 88697,
- "released": "2026-12-30T21:43:27",
- "notes": "프린터 설정 표시 수정, 인쇄를 시작하지 못하면 올린 파일 삭제",
- "signature": "fMmV97O8EBf92nclIew5LDYEYyASERbC9vKyAEThBOB332jHa50tGJ0i+oXCOiuXeOZeWAL2RfYxNu6E59yVDw=="
+ "url": "releases/omr-10.2.2.zip",
+ "sha256": "2735ac4d84ca7ace8ffc7e47397bf2ec8490bc9425a244d489571ca80b3e6eda",
+ "size": 89503,
+ "released": "2026-12-31T23:44:26",
+ "notes": "인쇄를 두 번 눌렀을 때 파일이 지워지던 것, 틀린 번호 칸이 날짜·소수일 때 잘못 읽던 것, 검사·인쇄가 멈추던 것 수정",
+ "signature": "22kHINla/tNF6i6tyN+zqtrEDcEDYtTsRECJhWaM8t8p0xVzDSNvxEKgdJcXBQmlKFedWpM7oGPRltK0f5OsDA=="
 }
